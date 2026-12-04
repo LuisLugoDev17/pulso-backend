@@ -2,3 +2,4 @@ fastapi
 uvicorn
 yt-dlp
 pydantic
+opentelemetry-api<1.46
