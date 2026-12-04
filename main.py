@@ -16,6 +16,7 @@ def get_audio_url(request: VideoRequest):
         'format': 'bestaudio/best',
         'quiet': True,
         'no_warnings': True,
+        'cookiefile': 'cookies.txt',
     }
 
     try:
