@@ -1,5 +1,5 @@
 fastapi
 uvicorn
-yt-dlp
+yt-dlp[default]
 pydantic
 opentelemetry-api<1.46

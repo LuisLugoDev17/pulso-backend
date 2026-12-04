@@ -1,6 +1,9 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 import yt_dlp
+import os
+
+os.environ["PATH"] += os.pathsep + os.path.expanduser("~/.deno/bin")
 
 app = FastAPI(title="Pulso Audio Downloader API")
 
@@ -13,7 +16,7 @@ def get_audio_url(request: VideoRequest):
     Recibe una URL de YouTube y devuelve la URL directa del audio.
     """
     ydl_opts = {
-        'format': 'bestaudio/best',
+        'format': 'bestaudio/best/ba/b',
         'quiet': True,
         'no_warnings': True,
         'cookiefile': 'cookies.txt',
